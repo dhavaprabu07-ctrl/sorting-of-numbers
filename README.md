@@ -22,7 +22,26 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
 
 ## Program (Ascending order)
 
-```asm
+```
+MOV  RO,#40H
+MOV R6,30H
+DEC R6
+MOV A,R1
+MOV R7,A
+MOV A,@RO
+INC RO
+MOV B,@RO
+CJNE A,B,CHECK
+SJMP DOWN
+JC DOWN
+MOV @RO,A
+DEC RO
+MOV @RO,B
+INC RO
+DJNZ R6,LOOP
+DJNZ R1,LOOP1
+SJMP HERE
+END
 
 
 
@@ -30,6 +49,7 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
 ```
 ## OUTPUT(Ascending order)
 
+<img width="1888" height="1028" alt="sorting op" src="https://github.com/user-attachments/assets/f01e28d2-c2ee-4ddb-a7a1-a1f9794aefe5" />
 
 
 ---
